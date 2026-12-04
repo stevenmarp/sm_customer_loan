@@ -1,0 +1,1054 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 13:31+0000\n"
+"PO-Revision-Date: 2026-12-03 13:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / early payoff"
+msgstr "%(loan)s / 조기 보상"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / installment %(number)s"
+msgstr "%(loan)s / 할부 %(number)s"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "A full payoff cannot be linked to only one installment."
+msgstr "전체 지불은 하나의 분할에만 연결될 수 없습니다."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Accounting and Other Information"
+msgstr "회계 및 기타 정보"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "Action Needed"
+msgstr "조치 필요"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_ids
+msgid "Activities"
+msgstr "활동"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "활동 예외 장식"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_plans_ids
+msgid "Activity Plans"
+msgstr "활동 계획"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid "Activity State"
+msgstr "활동 상태"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "활동 유형 아이콘"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Advanced Installment Intervals"
+msgstr "고급 할부 간격"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__advanced_intervals
+msgid "Advanced Intervals"
+msgstr "고급 간격"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__annual_rate
+msgid "Annual Interest (%)"
+msgstr "연 이자율 (%)"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Annual interest must be a non-negative finite number."
+msgstr "연이자는 음수가 아닌 유한수여야 합니다."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Approve Loan"
+msgstr "대출 승인"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_by
+msgid "Approved By"
+msgstr "승인자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_on
+msgid "Approved On"
+msgstr "승인 날짜"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_attachment_count
+msgid "Attachment Count"
+msgstr "첨부 파일 수"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__partner_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__partner_id
+msgid "Borrower / Lender"
+msgstr "차용자 / 대출자"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Calculate Installments"
+msgstr "할부 계산"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Calculate installments before submitting the loan."
+msgstr "대출을 제출하기 전에 할부 금액을 계산하세요."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Cancel"
+msgstr "취소"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel Loan"
+msgstr "대출 취소"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel this loan? Posted repayments must be reversed first."
+msgstr "이 대출을 취소하시겠습니까? 게시된 상환액을 먼저 취소해야 합니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__cancel
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__cancel
+msgid "Cancelled"
+msgstr "취소됨"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid ""
+"Choose months, years or days between loan installments. The default interval"
+" is one month."
+msgstr "대출 분할 사이의 월, 연도 또는 일수를 선택하십시오. 기본 간격은 1개월입니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+msgid "Choose the number of months, years or days between loan installments."
+msgstr "대출 분할 사이의 개월, 연도 또는 일 수를 선택하십시오."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Clear All"
+msgstr "모두 지우기"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Clear installments before submitting the loan."
+msgstr "대출을 제출하기 전에 할부금을 지우십시오."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__company_id
+msgid "Company"
+msgstr "회사"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_res_config_settings
+msgid "Config Settings"
+msgstr "환경 설정"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure an interest account before charging interest."
+msgstr "이자를 청구하기 전에 이자 계정을 구성하십시오."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure the interest income or expense account."
+msgstr "이자소득 또는 지출 계정을 구성합니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Configure the repayment journal, loan principal account and repayment "
+"account."
+msgstr "상환일지, 대출원금계좌, 상환계좌를 구성합니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Confirm the loan before recording a repayment."
+msgstr "상환을 기록하기 전에 대출을 확인하십시오."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__approved
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__approved
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Confirmed"
+msgstr "확인됨"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_uid
+msgid "Created by"
+msgstr "작성자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_date
+msgid "Created on"
+msgstr "작성일자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__currency_id
+msgid "Currency"
+msgstr "통화"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_bank_statement_line__sm_customer_loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__sm_customer_loan_id
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Customer / Vendor Loan"
+msgstr "고객/벤더 대출"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_installments
+msgid "Customer Installments"
+msgstr "고객 할부"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__customer
+msgid "Customer Loan"
+msgstr "고객대출"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_loans
+msgid "Customer Loans"
+msgstr "고객대출"
+
+#. module: sm_customer_loan
+#: model:ir.module.category,name:sm_customer_loan.category_loan
+#: model:ir.module.module,shortdesc:base.module_sm_customer_loan
+#: model:res.groups.privilege,name:sm_customer_loan.privilege_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Customer and Vendor Loans"
+msgstr "고객 및 공급업체 대출"
+
+#. module: sm_customer_loan
+#: model:ir.module.module,summary:base.module_sm_customer_loan
+msgid ""
+"Customer and bank loans with reducing-balance installments, repayment "
+"entries and early payoff"
+msgstr "잔액 감소 분할, 상환 항목 및 조기 상환이 포함된 고객 및 은행 대출"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan
+msgid "Customer or Vendor Loan"
+msgstr "고객 또는 공급업체 대출"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_installment
+msgid "Customer or Vendor Loan Installment"
+msgstr "고객 또는 공급업체 대출 할부"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__date
+msgid "Date"
+msgstr "날짜"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__days
+msgid "Days"
+msgstr "일"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__display_name
+msgid "Display Name"
+msgstr "표시명"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__done
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Done"
+msgstr "완료"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__due_date
+msgid "Due Date"
+msgstr "마감 기한"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__early_settlement
+msgid "Early Settlement"
+msgstr "조기 정착"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Enable Advanced Installment Intervals in Accounting Settings first."
+msgstr "먼저 회계 설정에서 고급 할부 간격을 활성화하세요."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_follower_ids
+msgid "Followers"
+msgstr "팔로워"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "팔로워 (협력사)"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__payoff
+msgid "Full Loan"
+msgstr "전액대출"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid ""
+"Future scheduled interest is excluded. Enter zero to waive it or specify the"
+" interest agreed for this payoff."
+msgstr "미래의 예정이자는 제외됩니다. 이를 포기하려면 0을 입력하거나 이 보상에 대해 합의된 이자를 지정하십시오."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__has_message
+msgid "Has Message"
+msgstr "메시지가 있습니다"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon"
+msgstr "아이콘"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "예외 활동을 표시하기 위한 아이콘"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "만약 선택하였으면, 신규 메시지에 주의를 기울여야 합니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "이 옵션을 선택하면 일부 정보가 전달 오류를 생성합니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__installment_amount
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__installment_id
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__installment
+msgid "Installment"
+msgstr "할부"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_number
+msgid "Installment Interval"
+msgstr "할부간격"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Installments"
+msgstr "할부"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__interest_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Interest"
+msgstr "관심"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__interest_amount
+msgid "Interest Amount"
+msgstr "이자금액"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interest_account_id
+msgid "Interest Income / Expense Account"
+msgstr "이자수익/비용 계정"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__paid_interest_amount
+msgid "Interest Paid"
+msgstr "이자 지급"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_unit
+msgid "Interval Unit"
+msgstr "간격 단위"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_is_follower
+msgid "Is Follower"
+msgstr "팔로워임"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__is_paid
+msgid "Is Paid"
+msgstr "유료"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__journal_id
+msgid "Journal"
+msgstr "전표"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_account_move
+msgid "Journal Entry"
+msgstr "전표 입력"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_uid
+msgid "Last Updated by"
+msgstr "최근 갱신한 사람"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_date
+msgid "Last Updated on"
+msgstr "최근 갱신 일자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__loan_id
+msgid "Loan"
+msgstr "대출"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Loan Amount"
+msgstr "대출금액"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__start_date
+msgid "Loan Date"
+msgstr "대출 날짜"
+
+#. module: sm_customer_loan
+#: model:ir.ui.menu,name:sm_customer_loan.menu_loans
+msgid "Loan Management"
+msgstr "대출 관리"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__principal_account_id
+msgid "Loan Principal Account"
+msgstr "대출 원금계좌"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_payment
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Loan Repayment"
+msgstr "대출 상환"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan Repayment Entries"
+msgstr "대출 상환 항목"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_state
+msgid "Loan Status"
+msgstr "대출현황"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_type
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_type
+msgid "Loan Type"
+msgstr "대출 유형"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan amount must be positive and finite."
+msgstr "대출 금액은 양수이고 유한해야 합니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan terms and accounts can only be changed before submission."
+msgstr "대출 조건 및 계좌는 제출 전에만 변경할 수 있습니다."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Loan terms and repayment agreement"
+msgstr "대출 조건 및 상환 계약"
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_manager
+msgid "Manager"
+msgstr "관리자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "Material Symbols 아이콘(예: checklist)"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error
+msgid "Message Delivery error"
+msgstr "메시지 전송 오류"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_ids
+msgid "Messages"
+msgstr "메시지"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__mode
+msgid "Mode"
+msgstr "모드"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__months
+msgid "Months"
+msgstr "월"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_count
+msgid "Move Count"
+msgstr "이동 횟수"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "내 활동 마감일"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "My Loans"
+msgstr "내 대출"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__name
+msgid "Name"
+msgstr "이름"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "New"
+msgstr "신규"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "다음 활동 마감일"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_summary
+msgid "Next Activity Summary"
+msgstr "다음 활동 요약"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_id
+msgid "Next Activity Type"
+msgstr "다음 활동 유형"
+
+#. module: sm_customer_loan
+#: model:res.groups.privilege,placeholder:sm_customer_loan.privilege_loan
+msgid "No"
+msgstr "아니오"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__notes
+msgid "Notes"
+msgstr "메모"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of Actions"
+msgstr "작업 수"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_count
+msgid "Number of Installments"
+msgstr "할부 횟수"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of errors"
+msgstr "오류 횟수"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "조치가 필요한 메시지 수"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "전송 오류가 발생한 메시지 수입니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Off-balance accounts cannot be used for loan repayments."
+msgstr "부외 계좌는 대출 상환에 사용할 수 없습니다."
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_user
+msgid "Officer"
+msgstr "담당자"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a cancelled loan without active repayments may be reset."
+msgstr "활성 상환 없이 취소된 대출만 재설정될 수 있습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a confirmed loan with unpaid principal may be settled."
+msgstr "원금이 미납된 확정 대출만 정산될 수 있습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a draft loan may be submitted."
+msgstr "초안 대출만 제출할 수 있습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may approve, cancel or reset a loan."
+msgstr "대출 관리자만이 대출을 승인, 취소 또는 재설정할 수 있습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may change the responsible user."
+msgstr "대출 관리자만이 책임 사용자를 변경할 수 있습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only an unpaid installment of a confirmed loan may be paid."
+msgstr "확인된 대출금의 미지급 분할금만 지불할 수 있습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Only unsubmitted or cancelled loans without journal entries may be deleted."
+msgstr "분개가 없는 미제출 또는 취소된 대출만 삭제할 수 있습니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__paid
+msgid "Paid"
+msgstr "유급"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_interest
+msgid "Paid Interest"
+msgstr "지급이자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_principal
+msgid "Paid Principal"
+msgstr "유료 교장"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Partner"
+msgstr "협력사"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Pay"
+msgstr "지불"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Pay Full Loan"
+msgstr "대출금 전액 지불"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Pay Installment"
+msgstr "할부결제"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__payment_date
+msgid "Payment Date"
+msgstr "결제일"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__principal_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Principal"
+msgstr "주요한"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__principal_amount
+msgid "Principal Amount"
+msgstr "원금"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Outstanding"
+msgstr "뛰어난 교장"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Repaid"
+msgstr "원금 상환"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Principal, repayment and interest accounts must be different."
+msgstr "원금, 상환, 이자 계정이 달라야 합니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid "Processing Fee"
+msgstr "처리 수수료"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Processing fee must be a non-negative finite number."
+msgstr "처리 수수료는 음수가 아닌 유한수여야 합니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid ""
+"Reference amount only. Not included in installments or repayment entries."
+msgstr "참고금액만. 할부 또는 상환 항목에 포함되지 않습니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__remaining_principal
+msgid "Remaining Principal"
+msgstr "남은 교장"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_form
+msgid "Repayment"
+msgstr "반환"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Repayment %(entry)s recorded: principal %(principal)s and interest "
+"%(interest)s."
+msgstr "상환 %(entry)s 기록: 원금 %(principal)s 및 이자 %(interest)s."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__repayment_account_id
+msgid "Repayment Bank / Cash Account"
+msgstr "상환은행/현금계좌"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Repayment Entries"
+msgstr "상환 항목"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__move_id
+msgid "Repayment Entry"
+msgstr "상환항목"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__journal_id
+msgid "Repayment Journal"
+msgstr "상환 저널"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Repayment interest must be a non-negative finite amount."
+msgstr "상환 이자는 음수가 아닌 유한 금액이어야 합니다."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid ""
+"Repayments post journal entries. Loan funding and the reference processing "
+"fee are recorded separately. The first installment is due one interval after"
+" the loan date."
+msgstr ""
+"상환은 분개를 전기합니다. 대출 자금과 참조 처리 수수료는 별도로 기록됩니다. 첫 번째 할부금은 대출일로부터 1개월 후에 만기됩니다."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Reset to Draft"
+msgstr "미결로 초기화"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__user_id
+msgid "Responsible"
+msgstr "담당자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_user_id
+msgid "Responsible User"
+msgstr "담당 사용자"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Reverse posted repayment entries before cancelling the loan."
+msgstr "대출을 취소하기 전에 게시된 상환 항목을 취소합니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "SMS 전송 에러"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Installments"
+msgstr "예정된 할부"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_interest
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Interest"
+msgstr "예정된 이자"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__remaining_principal
+msgid "Scheduled Principal Balance"
+msgstr "예정된 원금 잔액"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_total
+msgid "Scheduled Total"
+msgstr "예정된 합계"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Select an active repayment journal from the loan company."
+msgstr "대출 회사의 활성 상환 저널을 선택하십시오."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "Select an installment to record its repayment."
+msgstr "상환을 기록할 할부를 선택합니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__sequence
+msgid "Sequence"
+msgstr "순서"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__stage
+msgid "Stage"
+msgstr "단계"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__state
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__state
+msgid "State"
+msgstr "시/도"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Status"
+msgstr "상태"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"활동 기준 상태\n"
+"기한 초과: 기한이 이미 지났습니다.\n"
+"오늘: 활동 날짜가 오늘입니다.\n"
+"예정: 향후 계획된 활동입니다."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Submit Request"
+msgstr "요청 제출"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Submit the loan before approving it."
+msgstr "승인하기 전에 대출을 제출하세요."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment amount is too large to calculate."
+msgstr "할부금액이 너무 커서 계산이 불가능합니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"The installment principal rounds to zero. Increase the loan amount or reduce"
+" its duration."
+msgstr "할부 원금은 0으로 반올림됩니다. 대출 금액을 늘리거나 기간을 줄이세요."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment schedule extends beyond the supported calendar range."
+msgstr "할부 일정이 지원되는 달력 범위를 벗어납니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The interest rate or interval is too large to calculate."
+msgstr "이자율이나 간격이 너무 커서 계산할 수 없습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The journal currency must match the loan currency."
+msgstr "분개 통화는 대출 통화와 일치해야 합니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "There are no unpaid installments."
+msgstr "미납된 할부가 없습니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "This installment is not an unpaid installment of the selected loan."
+msgstr "이 할부금은 선택한 대출금의 미지급 할부가 아닙니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__draft
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__draft
+msgid "To Request"
+msgstr "요청하려면"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__total_amount
+msgid "Total Amount"
+msgstr "총계"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__total_paid
+msgid "Total Paid"
+msgstr "총 납부액"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "레코드에 있는 예외 활동의 유형입니다."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__draft
+msgid "Unpaid"
+msgstr "무급"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use 1 to 1200 installments and a positive interval."
+msgstr "1~1200회 분할과 양수 간격을 사용합니다."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use the loan workflow buttons to change approval or repayment records."
+msgstr "승인 또는 상환 기록을 변경하려면 대출 워크플로 버튼을 사용하세요."
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_installments
+msgid "Vendor / Bank Installments"
+msgstr "공급업체/은행 할부"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__vendor
+msgid "Vendor / Bank Loan"
+msgstr "판매자 / 은행 대출"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_loans
+msgid "Vendor / Bank Loans"
+msgstr "공급업체/은행 대출"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__waiting
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__waiting
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Waiting for Approval"
+msgstr "승인 대기"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__years
+msgid "Years"
+msgstr "년"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "sm_customer_loan_id"
+msgstr "sm_customer_loan_id"

@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+access_loan_user,Loan officer,sm.customer.loan,group_loan_user,crud,"[('user_id', '=', user.id)]"
+access_loan_manager,Loan manager,sm.customer.loan,group_loan_manager,crud,
+access_installment_user,Loan installment officer,sm.customer.loan.installment,group_loan_user,r,"[('loan_id.user_id', '=', user.id)]"
+access_installment_manager,Loan installment manager,sm.customer.loan.installment,group_loan_manager,r,
+access_payment_user,Loan repayment wizard,sm.customer.loan.payment,group_loan_user,crud,
