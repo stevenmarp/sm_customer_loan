@@ -1,0 +1,1081 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 13:31+0000\n"
+"PO-Revision-Date: 2026-12-03 13:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / early payoff"
+msgstr "%(loan)s / pagamento antecipado"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / installment %(number)s"
+msgstr "%(loan)s / parcelamento %(number)s"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "A full payoff cannot be linked to only one installment."
+msgstr "O pagamento integral não pode estar vinculado a apenas uma parcela."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Accounting and Other Information"
+msgstr "Contabilidade e outras informações"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "Action Needed"
+msgstr "Ação Necessária"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_ids
+msgid "Activities"
+msgstr "Atividades"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Marcador de Exceções de Atividade"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid "Activity State"
+msgstr "Estado da Atividade"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ícone de Tipo de Atividade"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Advanced Installment Intervals"
+msgstr "Intervalos de parcelamento avançados"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__advanced_intervals
+msgid "Advanced Intervals"
+msgstr "Intervalos Avançados"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__annual_rate
+msgid "Annual Interest (%)"
+msgstr "Juro anual (%)"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Annual interest must be a non-negative finite number."
+msgstr "Os juros anuais devem ser um número finito não negativo."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Approve Loan"
+msgstr "Aprovar empréstimo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_by
+msgid "Approved By"
+msgstr "Aprovado por"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_on
+msgid "Approved On"
+msgstr "Aprovado em"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_attachment_count
+msgid "Attachment Count"
+msgstr "Número de Anexos"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__partner_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__partner_id
+msgid "Borrower / Lender"
+msgstr "Mutuário / Credor"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Calculate Installments"
+msgstr "Calcular parcelas"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Calculate installments before submitting the loan."
+msgstr "Calcule as parcelas antes de enviar o empréstimo."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel Loan"
+msgstr "Cancelar empréstimo"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel this loan? Posted repayments must be reversed first."
+msgstr ""
+"Cancelar este empréstimo? Os reembolsos lançados devem ser revertidos "
+"primeiro."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__cancel
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__cancel
+msgid "Cancelled"
+msgstr "Cancelada"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid ""
+"Choose months, years or days between loan installments. The default interval"
+" is one month."
+msgstr ""
+"Escolha meses, anos ou dias entre as parcelas do empréstimo. O intervalo "
+"padrão é de um mês."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+msgid "Choose the number of months, years or days between loan installments."
+msgstr ""
+"Escolha o número de meses, anos ou dias entre as parcelas do empréstimo."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Clear All"
+msgstr "Limpar tudo"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Clear installments before submitting the loan."
+msgstr "Liquide as parcelas antes de enviar o empréstimo."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_res_config_settings
+msgid "Config Settings"
+msgstr "Configurações"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure an interest account before charging interest."
+msgstr "Configure uma conta de juros antes de cobrar juros."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure the interest income or expense account."
+msgstr "Configure a conta de receitas ou despesas de juros."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Configure the repayment journal, loan principal account and repayment "
+"account."
+msgstr ""
+"Configure o diário de reembolso, a conta principal do empréstimo e a conta "
+"de reembolso."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Confirm the loan before recording a repayment."
+msgstr "Confirme o empréstimo antes de registrar um reembolso."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__approved
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__approved
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Confirmed"
+msgstr "Confirmado"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__currency_id
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_bank_statement_line__sm_customer_loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__sm_customer_loan_id
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Customer / Vendor Loan"
+msgstr "Empréstimo de cliente/fornecedor"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_installments
+msgid "Customer Installments"
+msgstr "Parcelas do cliente"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__customer
+msgid "Customer Loan"
+msgstr "Empréstimo ao cliente"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_loans
+msgid "Customer Loans"
+msgstr "Empréstimos ao cliente"
+
+#. module: sm_customer_loan
+#: model:ir.module.category,name:sm_customer_loan.category_loan
+#: model:res.groups.privilege,name:sm_customer_loan.privilege_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Customer and Vendor Loans"
+msgstr "Empréstimos para clientes e fornecedores"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan
+msgid "Customer or Vendor Loan"
+msgstr "Empréstimo de cliente ou fornecedor"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_installment
+msgid "Customer or Vendor Loan Installment"
+msgstr "Parcela do empréstimo do cliente ou fornecedor"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__date
+msgid "Date"
+msgstr "Data"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__days
+msgid "Days"
+msgstr "Dias"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__display_name
+msgid "Display Name"
+msgstr "Nome"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__done
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Done"
+msgstr "Concluído"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__due_date
+msgid "Due Date"
+msgstr "Data de Vencimento"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__early_settlement
+msgid "Early Settlement"
+msgstr "Liquidação Antecipada"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Enable Advanced Installment Intervals in Accounting Settings first."
+msgstr ""
+"Ative primeiro os intervalos de parcelamento avançados nas configurações de "
+"contabilidade."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Parceiros)"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "ícone do Font awesome ex. fa-tasks"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__payoff
+msgid "Full Loan"
+msgstr "Empréstimo integral"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid ""
+"Future scheduled interest is excluded. Enter zero to waive it or specify the"
+" interest agreed for this payoff."
+msgstr ""
+"Os juros programados futuros estão excluídos. Insira zero para dispensá-lo "
+"ou especifique os juros acordados para esse pagamento."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__has_message
+msgid "Has Message"
+msgstr "Há Mensagem"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon"
+msgstr "Ícone"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "ícone para indicar uma exceção na atividade."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Se selecionado, há novas mensagens que requerem a sua atenção."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Se estiver marcado, algumas mensagens têm um erro de entrega."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__installment_amount
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__installment_id
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__installment
+msgid "Installment"
+msgstr "Prestação"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_number
+msgid "Installment Interval"
+msgstr "Intervalo de parcelamento"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Installments"
+msgstr "Prestações"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__interest_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Interest"
+msgstr "Interesse"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__interest_amount
+msgid "Interest Amount"
+msgstr "Valor dos juros"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interest_account_id
+msgid "Interest Income / Expense Account"
+msgstr "Conta de receitas/despesas de juros"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__paid_interest_amount
+msgid "Interest Paid"
+msgstr "Juros pagos"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_unit
+msgid "Interval Unit"
+msgstr "Unidade de intervalo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_is_follower
+msgid "Is Follower"
+msgstr "É Seguidor"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__is_paid
+msgid "Is Paid"
+msgstr "É pago"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__journal_id
+msgid "Journal"
+msgstr "Diário"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_account_move
+msgid "Journal Entry"
+msgstr "Lançamento de Diário"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_uid
+msgid "Last Updated by"
+msgstr "Última Atualização por"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_date
+msgid "Last Updated on"
+msgstr "Última Atualização em"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__loan_id
+msgid "Loan"
+msgstr "Empréstimo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Loan Amount"
+msgstr "Valor do empréstimo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__start_date
+msgid "Loan Date"
+msgstr "Data do empréstimo"
+
+#. module: sm_customer_loan
+#: model:ir.ui.menu,name:sm_customer_loan.menu_loans
+msgid "Loan Management"
+msgstr "Gestão de Empréstimos"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__principal_account_id
+msgid "Loan Principal Account"
+msgstr "Conta principal do empréstimo"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_payment
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Loan Repayment"
+msgstr "Reembolso de Empréstimo"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan Repayment Entries"
+msgstr "Lançamentos de reembolso de empréstimos"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_state
+msgid "Loan Status"
+msgstr "Situação do empréstimo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_type
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_type
+msgid "Loan Type"
+msgstr "Tipo de empréstimo"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan amount must be positive and finite."
+msgstr "O valor do empréstimo deve ser positivo e finito."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan terms and accounts can only be changed before submission."
+msgstr ""
+"Os termos e contas do empréstimo só podem ser alterados antes do envio."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Loan terms and repayment agreement"
+msgstr "Termos do empréstimo e acordo de reembolso"
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_manager
+msgid "Manager"
+msgstr "Gestor"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error
+msgid "Message Delivery error"
+msgstr "Erro de Envio de Mensagem"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_ids
+msgid "Messages"
+msgstr "Mensagens"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__mode
+msgid "Mode"
+msgstr "Modo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__months
+msgid "Months"
+msgstr "Meses"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_count
+msgid "Move Count"
+msgstr "Contagem de movimentos"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Prazo das Minhas Atividades"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "My Loans"
+msgstr "Meus empréstimos"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "New"
+msgstr "Novo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Prazo da Próxima Atividade"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resumo da Próxima Atividade"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipo da Atividade Seguinte"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__notes
+msgid "Notes"
+msgstr "Notas"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de Ações"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_count
+msgid "Number of Installments"
+msgstr "Número de prestações"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de erros"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Número de mensagens que requerem ação"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensagens com um erro de entrega"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Off-balance accounts cannot be used for loan repayments."
+msgstr ""
+"As contas extrapatrimoniais não podem ser usadas para pagamentos de "
+"empréstimos."
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_user
+msgid "Officer"
+msgstr "Operador"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a cancelled loan without active repayments may be reset."
+msgstr ""
+"Apenas um empréstimo cancelado sem reembolsos ativos pode ser reiniciado."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a confirmed loan with unpaid principal may be settled."
+msgstr ""
+"Apenas um empréstimo confirmado com capital não pago pode ser liquidado."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a draft loan may be submitted."
+msgstr "Apenas um projeto de empréstimo pode ser apresentado."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may approve, cancel or reset a loan."
+msgstr ""
+"Somente um gestor de empréstimo pode aprovar, cancelar ou redefinir um "
+"empréstimo."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may change the responsible user."
+msgstr "Somente um gestor de crédito pode alterar o usuário responsável."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only an unpaid installment of a confirmed loan may be paid."
+msgstr ""
+"Somente uma parcela não paga de um empréstimo confirmado poderá ser paga."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Only unsubmitted or cancelled loans without journal entries may be deleted."
+msgstr ""
+"Somente empréstimos não apresentados ou cancelados sem lançamentos contábeis"
+" manuais podem ser excluídos."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__paid
+msgid "Paid"
+msgstr "Paga"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_interest
+msgid "Paid Interest"
+msgstr "Juros pagos"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_principal
+msgid "Paid Principal"
+msgstr "Principal pago"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Partner"
+msgstr "Parceiro"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Pay"
+msgstr "Pagar"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Pay Full Loan"
+msgstr "Pagar empréstimo integral"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Pay Installment"
+msgstr "Pagar parcelado"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__payment_date
+msgid "Payment Date"
+msgstr "Data de Pagamento"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__principal_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Principal"
+msgstr "Principal"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__principal_amount
+msgid "Principal Amount"
+msgstr "Valor principal"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Outstanding"
+msgstr "Principal Excelente"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Repaid"
+msgstr "Principal reembolsado"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Principal, repayment and interest accounts must be different."
+msgstr "As contas de capital, reembolso e juros devem ser diferentes."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid "Processing Fee"
+msgstr "Taxa de processamento"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Processing fee must be a non-negative finite number."
+msgstr "A taxa de processamento deve ser um número finito não negativo."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid ""
+"Reference amount only. Not included in installments or repayment entries."
+msgstr ""
+"Somente valor de referência. Não incluído em parcelas ou lançamentos de "
+"reembolso."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__remaining_principal
+msgid "Remaining Principal"
+msgstr "Diretor restante"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_form
+msgid "Repayment"
+msgstr "Reembolso"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Repayment %(entry)s recorded: principal %(principal)s and interest "
+"%(interest)s."
+msgstr ""
+"Reembolso %(entry)s registrado: principal %(principal)s e juros "
+"%(interest)s."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__repayment_account_id
+msgid "Repayment Bank / Cash Account"
+msgstr "Banco de reembolso/conta em dinheiro"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Repayment Entries"
+msgstr "Lançamentos de reembolso"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__move_id
+msgid "Repayment Entry"
+msgstr "Entrada de reembolso"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__journal_id
+msgid "Repayment Journal"
+msgstr "Diário de reembolso"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Repayment interest must be a non-negative finite amount."
+msgstr "Os juros de reembolso devem ser um valor finito não negativo."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid ""
+"Repayments post journal entries. Loan funding and the reference processing "
+"fee are recorded separately. The first installment is due one interval after"
+" the loan date."
+msgstr ""
+"Os reembolsos lançam lançamentos contábeis manuais. O financiamento do "
+"empréstimo e a taxa de processamento de referência são registados "
+"separadamente. A primeira parcela vence um intervalo após a data do "
+"empréstimo."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Reset to Draft"
+msgstr "Mudar para Rascunho"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__user_id
+msgid "Responsible"
+msgstr "Responsável"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_user_id
+msgid "Responsible User"
+msgstr "Utilizador Responsável"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Reverse posted repayment entries before cancelling the loan."
+msgstr ""
+"Reverter lançamentos de reembolso lançados antes de cancelar o empréstimo."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erro de Envio de SMS"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Installments"
+msgstr "Parcelas agendadas"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_interest
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Interest"
+msgstr "Juros programados"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__remaining_principal
+msgid "Scheduled Principal Balance"
+msgstr "Saldo Principal Programado"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_total
+msgid "Scheduled Total"
+msgstr "Total programado"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Select an active repayment journal from the loan company."
+msgstr "Selecione um diário de reembolso ativo da empresa de empréstimo."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "Select an installment to record its repayment."
+msgstr "Selecione uma parcela para registrar seu reembolso."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__sequence
+msgid "Sequence"
+msgstr "Sequência"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__stage
+msgid "Stage"
+msgstr "Etapa"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__state
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__state
+msgid "State"
+msgstr "Estado"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Status"
+msgstr "Estado"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Estados baseados nas atividades\n"
+"Vencida: Ultrapassada a data planeada\n"
+"Hoje: Data da atividade é a de hoje\n"
+"Planeada: Atividades futuras."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Submit Request"
+msgstr "Enviar solicitação"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Submit the loan before approving it."
+msgstr "Envie o empréstimo antes de aprová-lo."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment amount is too large to calculate."
+msgstr "O valor da parcela é muito grande para ser calculado."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"The installment principal rounds to zero. Increase the loan amount or reduce"
+" its duration."
+msgstr ""
+"O principal da parcela é arredondado para zero. Aumente o valor do "
+"empréstimo ou reduza sua duração."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment schedule extends beyond the supported calendar range."
+msgstr ""
+"O cronograma de parcelamento se estende além do intervalo de calendário "
+"suportado."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The interest rate or interval is too large to calculate."
+msgstr "A taxa ou intervalo de juros é muito grande para ser calculado."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The journal currency must match the loan currency."
+msgstr "A moeda do diário deve corresponder à moeda do empréstimo."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "There are no unpaid installments."
+msgstr "Não há parcelas não pagas."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "This installment is not an unpaid installment of the selected loan."
+msgstr "Esta parcela não é uma parcela não paga do empréstimo selecionado."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__draft
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__draft
+msgid "To Request"
+msgstr "Para solicitar"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__total_amount
+msgid "Total Amount"
+msgstr "Montante Total"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__total_paid
+msgid "Total Paid"
+msgstr "Total pago"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipo de atividade de exceção registrada."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__draft
+msgid "Unpaid"
+msgstr "Não paga"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use 1 to 1200 installments and a positive interval."
+msgstr "Use de 1 a 1200 parcelas e intervalo positivo."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use the loan workflow buttons to change approval or repayment records."
+msgstr ""
+"Use os botões do fluxo de trabalho do empréstimo para alterar os registros "
+"de aprovação ou reembolso."
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_installments
+msgid "Vendor / Bank Installments"
+msgstr "Fornecedor/Parcelas Bancárias"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__vendor
+msgid "Vendor / Bank Loan"
+msgstr "Vendedor / Empréstimo Bancário"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_loans
+msgid "Vendor / Bank Loans"
+msgstr "Fornecedor / Empréstimos Bancários"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__waiting
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__waiting
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Waiting for Approval"
+msgstr "A aguardar aprovação"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__website_message_ids
+msgid "Website Messages"
+msgstr "Mensagens do Website"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__website_message_ids
+msgid "Website communication history"
+msgstr "Histórico de comunicação do Website"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__years
+msgid "Years"
+msgstr "Anos"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "sm_customer_loan_id"
+msgstr "sm_customer_loan_id"

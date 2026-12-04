@@ -1,0 +1,1045 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 13:31+0000\n"
+"PO-Revision-Date: 2026-12-03 13:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / early payoff"
+msgstr "%(loan)s / 早期支払い"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / installment %(number)s"
+msgstr "%(loan)s / 分割払い %(number)s"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "A full payoff cannot be linked to only one installment."
+msgstr "全額の支払いを 1 回の分割払いだけにリンクすることはできません。"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Accounting and Other Information"
+msgstr "会計およびその他の情報"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "Action Needed"
+msgstr "要アクション"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_ids
+msgid "Activities"
+msgstr "活動"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "例外の活動を示す装飾"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid "Activity State"
+msgstr "活動ステータス"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "活動タイプアイコン"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Advanced Installment Intervals"
+msgstr "高度な分割払い間隔"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__advanced_intervals
+msgid "Advanced Intervals"
+msgstr "高度な間隔"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__annual_rate
+msgid "Annual Interest (%)"
+msgstr "年利 (%)"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Annual interest must be a non-negative finite number."
+msgstr "年利は負でない有限数でなければなりません。"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Approve Loan"
+msgstr "ローンの承認"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_by
+msgid "Approved By"
+msgstr "承認者"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_on
+msgid "Approved On"
+msgstr "承認日"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_attachment_count
+msgid "Attachment Count"
+msgstr "添付数"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__partner_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__partner_id
+msgid "Borrower / Lender"
+msgstr "借り手/貸し手"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Calculate Installments"
+msgstr "分割払いの計算"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Calculate installments before submitting the loan."
+msgstr "ローンを提出する前に分割払いを計算します。"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Cancel"
+msgstr "キャンセル"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel Loan"
+msgstr "ローンのキャンセル"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel this loan? Posted repayments must be reversed first."
+msgstr "このローンをキャンセルしますか?転記された返済は最初に取り消される必要があります。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__cancel
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__cancel
+msgid "Cancelled"
+msgstr "キャンセル済"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid ""
+"Choose months, years or days between loan installments. The default interval"
+" is one month."
+msgstr "ローン分割払い間の月、年、または日数を選択します。デフォルトの間隔は 1 か月です。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+msgid "Choose the number of months, years or days between loan installments."
+msgstr "ローン分割払い間の月数、年数、または日数を選択します。"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Clear All"
+msgstr "すべてクリア"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Clear installments before submitting the loan."
+msgstr "ローンを提出する前に分割払いを清算してください。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__company_id
+msgid "Company"
+msgstr "会社"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_res_config_settings
+msgid "Config Settings"
+msgstr "構成設定"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure an interest account before charging interest."
+msgstr "利息を請求する前に、利息アカウントを設定します。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure the interest income or expense account."
+msgstr "受取利息または支払利息の勘定科目を構成します。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Configure the repayment journal, loan principal account and repayment "
+"account."
+msgstr "返済仕訳帳、ローン元金口座、返済口座を設定します。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Confirm the loan before recording a repayment."
+msgstr "返済を記録する前にローンを確認してください。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__approved
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__approved
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Confirmed"
+msgstr "確定済"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_uid
+msgid "Created by"
+msgstr "作成者"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_date
+msgid "Created on"
+msgstr "作成日"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__currency_id
+msgid "Currency"
+msgstr "通貨"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_bank_statement_line__sm_customer_loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__sm_customer_loan_id
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Customer / Vendor Loan"
+msgstr "顧客/ベンダーローン"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_installments
+msgid "Customer Installments"
+msgstr "顧客の分割払い"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__customer
+msgid "Customer Loan"
+msgstr "顧客ローン"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_loans
+msgid "Customer Loans"
+msgstr "顧客ローン"
+
+#. module: sm_customer_loan
+#: model:ir.module.category,name:sm_customer_loan.category_loan
+#: model:res.groups.privilege,name:sm_customer_loan.privilege_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Customer and Vendor Loans"
+msgstr "顧客およびベンダーのローン"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan
+msgid "Customer or Vendor Loan"
+msgstr "顧客またはベンダーのローン"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_installment
+msgid "Customer or Vendor Loan Installment"
+msgstr "顧客またはベンダーのローン分割払い"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__date
+msgid "Date"
+msgstr "日付"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__days
+msgid "Days"
+msgstr "日数"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__display_name
+msgid "Display Name"
+msgstr "表示名"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__done
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Done"
+msgstr "完了"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__due_date
+msgid "Due Date"
+msgstr "支払期日"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__early_settlement
+msgid "Early Settlement"
+msgstr "早期決済"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Enable Advanced Installment Intervals in Accounting Settings first."
+msgstr "まず、アカウンティング設定で詳細な分割間隔を有効にします。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_follower_ids
+msgid "Followers"
+msgstr "フォロワー"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "フォロワー (取引先)"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Font awesomeのアイコン 例. fa-tasks"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__payoff
+msgid "Full Loan"
+msgstr "フルローン"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid ""
+"Future scheduled interest is excluded. Enter zero to waive it or specify the"
+" interest agreed for this payoff."
+msgstr "将来の予定利息は除きます。ゼロを入力して免除するか、このペイオフに対して合意された利息を指定します。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__has_message
+msgid "Has Message"
+msgstr "メッセージあり"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon"
+msgstr "アイコン"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "例外活動を示すアイコン"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "チェックした場合は、新しいメッセージに注意が必要です。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "有効にすると、一部のメッセージに配信エラーが発生します。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__installment_amount
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__installment_id
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__installment
+msgid "Installment"
+msgstr "分割払い"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_number
+msgid "Installment Interval"
+msgstr "分割払い間隔"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Installments"
+msgstr "分割払い"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__interest_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Interest"
+msgstr "興味"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__interest_amount
+msgid "Interest Amount"
+msgstr "利息額"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interest_account_id
+msgid "Interest Income / Expense Account"
+msgstr "利息収入・支出勘定"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__paid_interest_amount
+msgid "Interest Paid"
+msgstr "支払利息"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_unit
+msgid "Interval Unit"
+msgstr "インターバルユニット"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_is_follower
+msgid "Is Follower"
+msgstr "フォロー中"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__is_paid
+msgid "Is Paid"
+msgstr "支払われています"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__journal_id
+msgid "Journal"
+msgstr "仕訳帳"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_account_move
+msgid "Journal Entry"
+msgstr "仕訳"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_uid
+msgid "Last Updated by"
+msgstr "最終更新者"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_date
+msgid "Last Updated on"
+msgstr "最終更新日"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__loan_id
+msgid "Loan"
+msgstr "ローン"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Loan Amount"
+msgstr "融資額"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__start_date
+msgid "Loan Date"
+msgstr "貸出日"
+
+#. module: sm_customer_loan
+#: model:ir.ui.menu,name:sm_customer_loan.menu_loans
+msgid "Loan Management"
+msgstr "ローン管理"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__principal_account_id
+msgid "Loan Principal Account"
+msgstr "ローン元本口座"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_payment
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Loan Repayment"
+msgstr "ローン返済"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan Repayment Entries"
+msgstr "ローン返済エントリ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_state
+msgid "Loan Status"
+msgstr "融資状況"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_type
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_type
+msgid "Loan Type"
+msgstr "ローンの種類"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan amount must be positive and finite."
+msgstr "融資額は正で有限である必要があります。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan terms and accounts can only be changed before submission."
+msgstr "ローン条件とアカウントは提出前にのみ変更できます。"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Loan terms and repayment agreement"
+msgstr "融資条件と返済契約"
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_manager
+msgid "Manager"
+msgstr "マネージャー"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error
+msgid "Message Delivery error"
+msgstr "メッセージ配信エラー"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_ids
+msgid "Messages"
+msgstr "メッセージ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__mode
+msgid "Mode"
+msgstr "モード"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__months
+msgid "Months"
+msgstr "月"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_count
+msgid "Move Count"
+msgstr "移動回数"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "活動期限"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "My Loans"
+msgstr "私のローン"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__name
+msgid "Name"
+msgstr "名称"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "New"
+msgstr "新規"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "次の活動期限"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_summary
+msgid "Next Activity Summary"
+msgstr "次の活動概要"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_id
+msgid "Next Activity Type"
+msgstr "次の活動タイプ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__notes
+msgid "Notes"
+msgstr "ノート"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of Actions"
+msgstr "アクション数"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_count
+msgid "Number of Installments"
+msgstr "支払回数"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of errors"
+msgstr "エラー数"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "対応が必要なメッセージ数"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "配信エラーが発生されたメッセージ数"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Off-balance accounts cannot be used for loan repayments."
+msgstr "オフバランス口座はローンの返済には使用できません。"
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_user
+msgid "Officer"
+msgstr "担当者"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a cancelled loan without active repayments may be reset."
+msgstr "リセットできるのは、返済が行われていないキャンセルされたローンのみです。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a confirmed loan with unpaid principal may be settled."
+msgstr "元金が未払いの確認済みローンのみを決済できます。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a draft loan may be submitted."
+msgstr "手形ローンのみを提出できます。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may approve, cancel or reset a loan."
+msgstr "ローン管理者のみがローンを承認、キャンセル、リセットできます。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may change the responsible user."
+msgstr "責任者を変更できるのはローン管理者のみです。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only an unpaid installment of a confirmed loan may be paid."
+msgstr "確認されたローンの未払い分のみを支払うことができます。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Only unsubmitted or cancelled loans without journal entries may be deleted."
+msgstr "仕訳のない未提出またはキャンセルされたローンのみ削除できます。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__paid
+msgid "Paid"
+msgstr "有給"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_interest
+msgid "Paid Interest"
+msgstr "支払われた利息"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_principal
+msgid "Paid Principal"
+msgstr "元金支払い"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Partner"
+msgstr "取引先"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Pay"
+msgstr "支払"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Pay Full Loan"
+msgstr "ローンを全額支払う"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Pay Installment"
+msgstr "分割払い"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__payment_date
+msgid "Payment Date"
+msgstr "支払日"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__principal_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Principal"
+msgstr "主要"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__principal_amount
+msgid "Principal Amount"
+msgstr "元金金額"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Outstanding"
+msgstr "元本残高"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Repaid"
+msgstr "元金返済済み"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Principal, repayment and interest accounts must be different."
+msgstr "元金、返済、利息の口座は異なる必要があります。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid "Processing Fee"
+msgstr "手数料"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Processing fee must be a non-negative finite number."
+msgstr "処理手数料は負でない有限数でなければなりません。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid ""
+"Reference amount only. Not included in installments or repayment entries."
+msgstr "あくまで参考金額です。分割払いや返済額には含まれません。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__remaining_principal
+msgid "Remaining Principal"
+msgstr "残りの校長"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_form
+msgid "Repayment"
+msgstr "返済"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Repayment %(entry)s recorded: principal %(principal)s and interest "
+"%(interest)s."
+msgstr "返済 %(entry)s が記録されました: 元金 %(principal)s と利息 %(interest)s。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__repayment_account_id
+msgid "Repayment Bank / Cash Account"
+msgstr "返済銀行・現金口座"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Repayment Entries"
+msgstr "返済エントリ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__move_id
+msgid "Repayment Entry"
+msgstr "返済入力"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__journal_id
+msgid "Repayment Journal"
+msgstr "返済仕訳帳"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Repayment interest must be a non-negative finite amount."
+msgstr "返済利息は負ではない有限の金額である必要があります。"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid ""
+"Repayments post journal entries. Loan funding and the reference processing "
+"fee are recorded separately. The first installment is due one interval after"
+" the loan date."
+msgstr "返済は仕訳を転記します。ローン資金と参照処理手数料は個別に記録されます。初回の支払期限は、貸出日から 1 間隔後となります。"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Reset to Draft"
+msgstr "ドラフトに戻す"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__user_id
+msgid "Responsible"
+msgstr "担当者"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_user_id
+msgid "Responsible User"
+msgstr "担当ユーザ"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Reverse posted repayment entries before cancelling the loan."
+msgstr "ローンをキャンセルする前に、転記された返済エントリを取り消してください。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "SMS配信エラー"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Installments"
+msgstr "予定されている分割払い"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_interest
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Interest"
+msgstr "予定利息"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__remaining_principal
+msgid "Scheduled Principal Balance"
+msgstr "予定元本残高"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_total
+msgid "Scheduled Total"
+msgstr "予定合計"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Select an active repayment journal from the loan company."
+msgstr "ローン会社から有効な返済仕訳帳を選択します。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "Select an installment to record its repayment."
+msgstr "分割払いを選択して返済を記録します。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__sequence
+msgid "Sequence"
+msgstr "シーケンス"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__stage
+msgid "Stage"
+msgstr "ステージ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__state
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__state
+msgid "State"
+msgstr "都道府県・州"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Status"
+msgstr "ステータス"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"活動に基づくステータス\n"
+"遅延: 期限が既に過ぎています\n"
+"今日: 活動日は今日です\n"
+"予定: 今後の活動です"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Submit Request"
+msgstr "リクエストの送信"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Submit the loan before approving it."
+msgstr "ローンを承認する前に提出してください。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment amount is too large to calculate."
+msgstr "分割払いの金額が大きすぎて計算できません。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"The installment principal rounds to zero. Increase the loan amount or reduce"
+" its duration."
+msgstr "分割払い元本はゼロに丸められます。融資額を増やすか、融資期間を短縮します。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment schedule extends beyond the supported calendar range."
+msgstr "分割払いスケジュールは、サポートされているカレンダー範囲を超えています。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The interest rate or interval is too large to calculate."
+msgstr "金利または間隔が大きすぎて計算できません。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The journal currency must match the loan currency."
+msgstr "仕訳通貨はローン通貨と一致する必要があります。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "There are no unpaid installments."
+msgstr "未払いの分割払いはありません。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "This installment is not an unpaid installment of the selected loan."
+msgstr "この分割払いは、選択したローンの未払いの分割払いではありません。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__draft
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__draft
+msgid "To Request"
+msgstr "リクエストするには"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__total_amount
+msgid "Total Amount"
+msgstr "合計金額"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__total_paid
+msgid "Total Paid"
+msgstr "支払済み合計"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "レコード上の例外の活動タイプ。"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__draft
+msgid "Unpaid"
+msgstr "無給"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use 1 to 1200 installments and a positive interval."
+msgstr "1 ～ 1200 回の分割払いと正の間隔を使用します。"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use the loan workflow buttons to change approval or repayment records."
+msgstr "融資ワークフロー ボタンを使用して、承認または返済記録を変更します。"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_installments
+msgid "Vendor / Bank Installments"
+msgstr "ベンダー/銀行分割払い"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__vendor
+msgid "Vendor / Bank Loan"
+msgstr "ベンダー / 銀行ローン"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_loans
+msgid "Vendor / Bank Loans"
+msgstr "ベンダー/銀行ローン"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__waiting
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__waiting
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Waiting for Approval"
+msgstr "承認待ち"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__website_message_ids
+msgid "Website Messages"
+msgstr "ウェブサイトメッセージ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__website_message_ids
+msgid "Website communication history"
+msgstr "ウェブサイト通信履歴"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__years
+msgid "Years"
+msgstr "年"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "sm_customer_loan_id"
+msgstr "sm_customer_loan_id"

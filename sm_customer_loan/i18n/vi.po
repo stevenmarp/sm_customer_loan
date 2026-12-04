@@ -1,0 +1,1074 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 13:31+0000\n"
+"PO-Revision-Date: 2026-12-03 13:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / early payoff"
+msgstr "%(loan)s / hoàn trả sớm"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "%(loan)s / installment %(number)s"
+msgstr "%(loan)s / trả góp %(number)s"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "A full payoff cannot be linked to only one installment."
+msgstr "Khoản hoàn trả đầy đủ không thể được liên kết chỉ với một đợt."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Accounting and Other Information"
+msgstr "Kế toán và thông tin khác"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "Action Needed"
+msgstr "Tác vụ cần thiết"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_ids
+msgid "Activities"
+msgstr "Hoạt động"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Hoạt động ngoại lệ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid "Activity State"
+msgstr "Trạng thái hoạt động"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Biểu tượng loại hoạt động"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Advanced Installment Intervals"
+msgstr "Khoảng thời gian trả góp nâng cao"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__advanced_intervals
+msgid "Advanced Intervals"
+msgstr "Khoảng thời gian nâng cao"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__annual_rate
+msgid "Annual Interest (%)"
+msgstr "Lãi suất năm (%)"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Annual interest must be a non-negative finite number."
+msgstr "Lãi suất hàng năm phải là một số hữu hạn không âm."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Approve Loan"
+msgstr "Phê duyệt khoản vay"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_by
+msgid "Approved By"
+msgstr "Người duyệt"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__approved_on
+msgid "Approved On"
+msgstr "Đã phê duyệt Bật"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_attachment_count
+msgid "Attachment Count"
+msgstr "Số lượng tệp đính kèm"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__partner_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__partner_id
+msgid "Borrower / Lender"
+msgstr "Người vay/người cho vay"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Calculate Installments"
+msgstr "Tính toán trả góp"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Calculate installments before submitting the loan."
+msgstr "Tính toán trả góp trước khi nộp khoản vay."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Cancel"
+msgstr "Hủy"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel Loan"
+msgstr "Hủy khoản vay"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Cancel this loan? Posted repayments must be reversed first."
+msgstr ""
+"Hủy khoản vay này? Các khoản hoàn trả đã đăng phải được đảo ngược trước "
+"tiên."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__cancel
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__cancel
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid ""
+"Choose months, years or days between loan installments. The default interval"
+" is one month."
+msgstr ""
+"Chọn tháng, năm hoặc ngày giữa các đợt vay. Khoảng thời gian mặc định là một"
+" tháng."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_res_config_settings__sm_loan_advanced_intervals
+msgid "Choose the number of months, years or days between loan installments."
+msgstr "Chọn số tháng, năm hoặc số ngày giữa các đợt vay."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Clear All"
+msgstr "Xóa tất cả"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Clear installments before submitting the loan."
+msgstr "Xóa các đợt trả góp trước khi gửi khoản vay."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__company_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_res_config_settings
+msgid "Config Settings"
+msgstr "Cài đặt cấu hình"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure an interest account before charging interest."
+msgstr "Định cấu hình tài khoản lãi trước khi tính lãi."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Configure the interest income or expense account."
+msgstr "Cấu hình tài khoản thu nhập lãi hoặc chi phí."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Configure the repayment journal, loan principal account and repayment "
+"account."
+msgstr "Cấu hình nhật ký trả nợ, tài khoản gốc cho vay và tài khoản trả nợ."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Confirm the loan before recording a repayment."
+msgstr "Xác nhận khoản vay trước khi ghi nhận khoản trả nợ."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__approved
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__approved
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Confirmed"
+msgstr "Đã xác nhận"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__create_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__currency_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__currency_id
+msgid "Currency"
+msgstr "Tiền tệ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_bank_statement_line__sm_customer_loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__sm_customer_loan_id
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Customer / Vendor Loan"
+msgstr "Khoản vay của khách hàng/nhà cung cấp"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_installments
+msgid "Customer Installments"
+msgstr "Trả góp của khách hàng"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__customer
+msgid "Customer Loan"
+msgstr "Khoản vay khách hàng"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_customer_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_customer_loans
+msgid "Customer Loans"
+msgstr "Khoản vay khách hàng"
+
+#. module: sm_customer_loan
+#: model:ir.module.category,name:sm_customer_loan.category_loan
+#: model:res.groups.privilege,name:sm_customer_loan.privilege_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_settings
+msgid "Customer and Vendor Loans"
+msgstr "Khoản vay của khách hàng và nhà cung cấp"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan
+msgid "Customer or Vendor Loan"
+msgstr "Khoản vay của khách hàng hoặc nhà cung cấp"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_installment
+msgid "Customer or Vendor Loan Installment"
+msgstr "Trả góp khoản vay của khách hàng hoặc nhà cung cấp"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__date
+msgid "Date"
+msgstr "Ngày"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__days
+msgid "Days"
+msgstr "Ngày"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__display_name
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__done
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Done"
+msgstr "Hoàn tất"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__due_date
+msgid "Due Date"
+msgstr "Ngày đến hạn"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__early_settlement
+msgid "Early Settlement"
+msgstr "Giải quyết sớm"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Enable Advanced Installment Intervals in Accounting Settings first."
+msgstr ""
+"Trước tiên, hãy bật Khoảng thời gian trả góp nâng cao trong Cài đặt kế toán."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_follower_ids
+msgid "Followers"
+msgstr "Người theo dõi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Người theo dõi (Đối tác)"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Font biểu tượng, ví dụ: fa-tasks"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__payoff
+msgid "Full Loan"
+msgstr "Khoản vay đầy đủ"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid ""
+"Future scheduled interest is excluded. Enter zero to waive it or specify the"
+" interest agreed for this payoff."
+msgstr ""
+"Lãi suất dự kiến ​​trong tương lai được loại trừ. Nhập số 0 để từ bỏ hoặc "
+"chỉ định lãi suất đã thỏa thuận cho khoản hoàn trả này."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__has_message
+msgid "Has Message"
+msgstr "Có tin nhắn"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_account_move__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon"
+msgstr "Biểu tượng"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Biểu tượng cho thấy một hoạt động ngoại lệ."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Nếu chọn, bạn cần chú ý tới các tin nhắn mới."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Nếu chọn, một số tin nhắn sẽ có lỗi gửi."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__installment_amount
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__installment_id
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_payment__mode__installment
+msgid "Installment"
+msgstr "Trả góp"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_number
+msgid "Installment Interval"
+msgstr "Khoảng thời gian trả góp"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Installments"
+msgstr "Trả góp"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__interest_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Interest"
+msgstr "Quan tâm"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__interest_amount
+msgid "Interest Amount"
+msgstr "Số tiền lãi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interest_account_id
+msgid "Interest Income / Expense Account"
+msgstr "Tài khoản thu nhập lãi / chi phí"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__paid_interest_amount
+msgid "Interest Paid"
+msgstr "Lãi trả"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__interval_unit
+msgid "Interval Unit"
+msgstr "Đơn vị khoảng"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_is_follower
+msgid "Is Follower"
+msgstr "Là người theo dõi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__is_paid
+msgid "Is Paid"
+msgstr "được trả tiền"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__journal_id
+msgid "Journal"
+msgstr "Sổ nhật ký"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_account_move
+msgid "Journal Entry"
+msgstr "Bút toán"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_uid
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__write_date
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_id
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__loan_id
+msgid "Loan"
+msgstr "Khoản vay"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Loan Amount"
+msgstr "Số tiền cho vay"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__start_date
+msgid "Loan Date"
+msgstr "Ngày cho vay"
+
+#. module: sm_customer_loan
+#: model:ir.ui.menu,name:sm_customer_loan.menu_loans
+msgid "Loan Management"
+msgstr "Quản lý khoản vay"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__principal_account_id
+msgid "Loan Principal Account"
+msgstr "Tài khoản gốc cho vay"
+
+#. module: sm_customer_loan
+#: model:ir.model,name:sm_customer_loan.model_sm_customer_loan_payment
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Loan Repayment"
+msgstr "Trả nợ khoản vay"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan Repayment Entries"
+msgstr "Các khoản hoàn trả khoản vay"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_state
+msgid "Loan Status"
+msgstr "Tình trạng khoản vay"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__loan_type
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__loan_type
+msgid "Loan Type"
+msgstr "Loại khoản vay"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan amount must be positive and finite."
+msgstr "Số tiền cho vay phải dương và hữu hạn."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Loan terms and accounts can only be changed before submission."
+msgstr ""
+"Các điều khoản và tài khoản cho vay chỉ có thể được thay đổi trước khi nộp."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Loan terms and repayment agreement"
+msgstr "Điều kiện vay và thỏa thuận trả nợ"
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_manager
+msgid "Manager"
+msgstr "Quản lý"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error
+msgid "Message Delivery error"
+msgstr "Lỗi gửi tin nhắn"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_ids
+msgid "Messages"
+msgstr "Tin nhắn"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__mode
+msgid "Mode"
+msgstr "Chế độ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__months
+msgid "Months"
+msgstr "Tháng"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_count
+msgid "Move Count"
+msgstr "Số lần di chuyển"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Thời hạn hoạt động của tôi"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "My Loans"
+msgstr "Khoản vay của tôi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__name
+msgid "Name"
+msgstr "Tên"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "New"
+msgstr "Mới"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Thời hạn cho hoạt động tiếp theo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_summary
+msgid "Next Activity Summary"
+msgstr "Tóm tắt hoạt động tiếp theo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_type_id
+msgid "Next Activity Type"
+msgstr "Loại hoạt động tiếp theo"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__notes
+msgid "Notes"
+msgstr "Ghi chú"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Số lượng tác vụ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__installment_count
+msgid "Number of Installments"
+msgstr "Số kỳ trả góp"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of errors"
+msgstr "Số lượng lỗi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Số tin nhắn cần xử lý"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Số tin nhắn bị gửi lỗi"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Off-balance accounts cannot be used for loan repayments."
+msgstr "Tài khoản ngoại bảng không thể được sử dụng để trả nợ."
+
+#. module: sm_customer_loan
+#: model:res.groups,name:sm_customer_loan.group_loan_user
+msgid "Officer"
+msgstr "Nhân viên"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a cancelled loan without active repayments may be reset."
+msgstr ""
+"Chỉ khoản vay bị hủy mà không có khoản hoàn trả hiện hành mới có thể được "
+"đặt lại."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a confirmed loan with unpaid principal may be settled."
+msgstr ""
+"Chỉ một khoản vay đã được xác nhận với tiền gốc chưa thanh toán mới có thể "
+"được giải quyết."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a draft loan may be submitted."
+msgstr "Chỉ có thể nộp dự thảo khoản vay."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may approve, cancel or reset a loan."
+msgstr ""
+"Chỉ người quản lý khoản vay mới có thể phê duyệt, hủy bỏ hoặc đặt lại khoản "
+"vay."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only a loan manager may change the responsible user."
+msgstr ""
+"Chỉ người quản lý khoản vay mới có thể thay đổi người dùng chịu trách nhiệm."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Only an unpaid installment of a confirmed loan may be paid."
+msgstr ""
+"Chỉ có thể thanh toán một phần chưa thanh toán của khoản vay đã được xác "
+"nhận."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Only unsubmitted or cancelled loans without journal entries may be deleted."
+msgstr ""
+"Chỉ các khoản vay chưa gửi hoặc bị hủy mà không có nhật ký mới có thể bị "
+"xóa."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__paid
+msgid "Paid"
+msgstr "Có lương"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_interest
+msgid "Paid Interest"
+msgstr "Trả lãi"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__paid_principal
+msgid "Paid Principal"
+msgstr "Tiền gốc được trả"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Partner"
+msgstr "Đối tác"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_payment_form
+msgid "Pay"
+msgstr "Thanh toán"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Pay Full Loan"
+msgstr "Trả toàn bộ khoản vay"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Pay Installment"
+msgstr "Trả góp"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__payment_date
+msgid "Payment Date"
+msgstr "Ngày thanh toán"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__principal_amount
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_list
+msgid "Principal"
+msgstr "Hiệu trưởng"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__principal_amount
+msgid "Principal Amount"
+msgstr "Số tiền gốc"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Outstanding"
+msgstr "Tiền gốc còn nợ"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_list
+msgid "Principal Repaid"
+msgstr "Hoàn trả gốc"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Principal, repayment and interest accounts must be different."
+msgstr "Tài khoản gốc, tài khoản trả nợ và tài khoản lãi phải khác nhau."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid "Processing Fee"
+msgstr "Phí xử lý"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Processing fee must be a non-negative finite number."
+msgstr "Phí xử lý phải là số hữu hạn không âm."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__processing_fee
+msgid ""
+"Reference amount only. Not included in installments or repayment entries."
+msgstr ""
+"Số tiền tham khảo thôi. Không bao gồm trong các mục trả góp hoặc trả nợ."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__remaining_principal
+msgid "Remaining Principal"
+msgstr "Hiệu trưởng còn lại"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_loan_installment_form
+msgid "Repayment"
+msgstr "Trả nợ"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"Repayment %(entry)s recorded: principal %(principal)s and interest "
+"%(interest)s."
+msgstr ""
+"Khoản trả %(entry)s được ghi nhận: %(principal)s gốc và lãi %(interest)s."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__repayment_account_id
+msgid "Repayment Bank / Cash Account"
+msgstr "Ngân hàng trả nợ/Tài khoản tiền mặt"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__move_ids
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Repayment Entries"
+msgstr "Mục trả nợ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__move_id
+msgid "Repayment Entry"
+msgstr "Mục trả nợ"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__journal_id
+msgid "Repayment Journal"
+msgstr "Nhật ký trả nợ"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Repayment interest must be a non-negative finite amount."
+msgstr "Lãi suất hoàn trả phải là một số tiền hữu hạn không âm."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid ""
+"Repayments post journal entries. Loan funding and the reference processing "
+"fee are recorded separately. The first installment is due one interval after"
+" the loan date."
+msgstr ""
+"Trả nợ sau các mục nhật ký. Nguồn vốn cho vay và phí xử lý tài liệu tham "
+"khảo được ghi riêng. Khoản trả góp đầu tiên sẽ đáo hạn một khoảng thời gian "
+"sau ngày vay."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Reset to Draft"
+msgstr "Đặt lại thành nháp"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__user_id
+msgid "Responsible"
+msgstr "Người phụ trách"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__activity_user_id
+msgid "Responsible User"
+msgstr "Người phụ trách"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Reverse posted repayment entries before cancelling the loan."
+msgstr "Đảo ngược các mục trả nợ đã đăng trước khi hủy khoản vay."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Lỗi gửi SMS"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Installments"
+msgstr "Trả góp theo lịch trình"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_interest
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Scheduled Interest"
+msgstr "Lãi suất theo lịch trình"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__remaining_principal
+msgid "Scheduled Principal Balance"
+msgstr "Số dư gốc theo lịch trình"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__scheduled_total
+msgid "Scheduled Total"
+msgstr "Tổng số theo lịch trình"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Select an active repayment journal from the loan company."
+msgstr "Chọn một tạp chí trả nợ đang hoạt động từ công ty cho vay."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/wizard/payment.py:0
+msgid "Select an installment to record its repayment."
+msgstr "Chọn một đợt để ghi lại khoản hoàn trả của nó."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__sequence
+msgid "Sequence"
+msgstr "Trình tự"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__stage
+msgid "Stage"
+msgstr "Giai đoạn"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__state
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_installment__state
+msgid "State"
+msgstr "Trạng thái"
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Status"
+msgstr "Trạng thái"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Trạng thái dựa trên hoạt động\n"
+"Quá hạn: Hạn chót hạn đã qua\n"
+"Hôm nay: Hôm nay là ngày phải thực hiện\n"
+"Kế hoạch: Cần thực hiện trong tương lai."
+
+#. module: sm_customer_loan
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_form
+msgid "Submit Request"
+msgstr "Gửi yêu cầu"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Submit the loan before approving it."
+msgstr "Gửi khoản vay trước khi phê duyệt."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment amount is too large to calculate."
+msgstr "Số tiền trả góp quá lớn để tính toán."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid ""
+"The installment principal rounds to zero. Increase the loan amount or reduce"
+" its duration."
+msgstr ""
+"Tiền gốc trả góp làm tròn về 0. Tăng số tiền cho vay hoặc giảm thời hạn của "
+"nó."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The installment schedule extends beyond the supported calendar range."
+msgstr "Lịch trả góp vượt quá phạm vi lịch được hỗ trợ."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The interest rate or interval is too large to calculate."
+msgstr "Lãi suất hoặc khoảng thời gian quá lớn để tính toán."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "The journal currency must match the loan currency."
+msgstr "Đồng tiền ghi sổ phải khớp với đồng tiền cho vay."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "There are no unpaid installments."
+msgstr "Không có khoản trả góp nào chưa thanh toán."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "This installment is not an unpaid installment of the selected loan."
+msgstr ""
+"Khoản trả góp này không phải là khoản trả góp chưa thanh toán của khoản vay "
+"đã chọn."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__draft
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__draft
+msgid "To Request"
+msgstr "Để yêu cầu"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan_payment__total_amount
+msgid "Total Amount"
+msgstr "Tổng tiền"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__total_paid
+msgid "Total Paid"
+msgstr "Tổng đã trả"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Loại hoạt động ngoại lệ trong bản ghi."
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan_installment__state__draft
+msgid "Unpaid"
+msgstr "Không lương"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use 1 to 1200 installments and a positive interval."
+msgstr "Sử dụng trả góp từ 1 đến 1200 và khoảng thời gian tích cực."
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "Use the loan workflow buttons to change approval or repayment records."
+msgstr ""
+"Sử dụng các nút quy trình cho vay để thay đổi hồ sơ phê duyệt hoặc trả nợ."
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_installments
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_installments
+msgid "Vendor / Bank Installments"
+msgstr "Trả góp nhà cung cấp / ngân hàng"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__loan_type__vendor
+msgid "Vendor / Bank Loan"
+msgstr "Nhà cung cấp / Khoản vay ngân hàng"
+
+#. module: sm_customer_loan
+#: model:ir.actions.act_window,name:sm_customer_loan.action_vendor_loans
+#: model:ir.ui.menu,name:sm_customer_loan.menu_vendor_loans
+msgid "Vendor / Bank Loans"
+msgstr "Nhà cung cấp / Khoản vay ngân hàng"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__stage__waiting
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__state__waiting
+#: model_terms:ir.ui.view,arch_db:sm_customer_loan.view_customer_loan_search
+msgid "Waiting for Approval"
+msgstr "Chờ phê duyệt"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,field_description:sm_customer_loan.field_sm_customer_loan__website_message_ids
+msgid "Website Messages"
+msgstr "Thông báo trên trang web"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields,help:sm_customer_loan.field_sm_customer_loan__website_message_ids
+msgid "Website communication history"
+msgstr "Lịch sử trao đổi qua trang web"
+
+#. module: sm_customer_loan
+#: model:ir.model.fields.selection,name:sm_customer_loan.selection__sm_customer_loan__interval_unit__years
+msgid "Years"
+msgstr "Năm"
+
+#. module: sm_customer_loan
+#. odoo-python
+#: code:addons/sm_customer_loan/models/loan.py:0
+msgid "sm_customer_loan_id"
+msgstr "sm_customer_loan_id"

@@ -1,0 +1,9 @@
+<odoo noupdate="1">
+    <record id="sequence_customer_loan" model="ir.sequence">
+        <field name="name">Customer and Vendor Loans</field>
+        <field name="code">sm.customer.loan</field>
+        <field name="prefix">LOAN/</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+</odoo>
