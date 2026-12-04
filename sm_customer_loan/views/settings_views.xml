@@ -1,0 +1,16 @@
+<odoo>
+    <record id="view_loan_settings" model="ir.ui.view">
+        <field name="name">res.config.settings.loan.intervals</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='account']" position="inside">
+                <block title="Customer and Vendor Loans" id="sm_customer_loan_settings">
+                    <setting string="Advanced Installment Intervals" help="Choose months, years or days between loan installments. The default interval is one month.">
+                        <field name="sm_loan_advanced_intervals"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>
